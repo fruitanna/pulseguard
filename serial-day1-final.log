@@ -1,0 +1,247 @@
+
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+# ---> Starting devb
+---> Mounting file systems
+Path=0 - Intel 82371SB
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+No fstab entries found for type /boot
+---> Starting Networking
+if_up: tries exhausted
+ifconfig: interface vtnet0 does not exist
+no valid interfaces found
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+=== GATE TEST: running /proc/boot/root/hello ===
+HELLO_FROM_QNX800_GUEST: PulseGuard gate test
+=== GATE TEST: hello finished rc=0 ===
+=== PULSEGUARD DAY-1 TEST ===
+=== PULSEGUARD TEST 1: clean 10ms run (500 iters, expect 0 misses) ===
+PULSEGUARD: server up, listening on /dev/pulseguard (monitor tick 1 ms, max 32 tasks)
+PULSEGUARD: monitor thread up (1 ms timer+pulse)
+PULSEGUARD: REGISTER id=1 name=ctrl-loop pid=278547 period=10ms deadline=10ms policy=DEMOTE
+PG_DEMO: registered id=1 name=ctrl-loop period=10ms deadline=10ms policy=1 pid=278547
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=410 hb=0 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 10 -> 5
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=1 max_jitter_us=0
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=492 hb=3 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 5 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=2 max_jitter_us=4685
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=81 hb=18 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=3 max_jitter_us=4685
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=9507 hb=24 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=4 max_jitter_us=13160
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=4 hb=47 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=5 max_jitter_us=13160
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=15 hb=52 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=6 max_jitter_us=13160
+PG_DEMO: iter=100 hb=100 misses=6 max_jitter_us=13160 last_jitter_us=46
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=498 hb=119 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=7 max_jitter_us=13160
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=87 hb=144 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=8 max_jitter_us=13160
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=631 hb=172 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=9 max_jitter_us=13160
+PG_DEMO: iter=200 hb=200 misses=9 max_jitter_us=13160 last_jitter_us=-1
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=26 hb=211 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=10 max_jitter_us=13160
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=867 hb=224 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=11 max_jitter_us=13160
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=89 hb=244 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=12 max_jitter_us=13160
+PG_DEMO: iter=300 hb=300 misses=12 max_jitter_us=13160 last_jitter_us=-46
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=15 hb=315 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=13 max_jitter_us=13160
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=34 hb=339 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=14 max_jitter_us=13160
+PG_DEMO: iter=400 hb=400 misses=14 max_jitter_us=13160 last_jitter_us=-59
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=725 hb=403 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=15 max_jitter_us=13160
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=34 hb=414 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=16 max_jitter_us=13160
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=274 hb=438 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=17 max_jitter_us=16318
+PULSEGUARD: DEADLINE MISS id=1 name=ctrl-loop pid=278547 overrun_us=8 hb=456 policy=DEMOTE
+PULSEGUARD: DEMOTE id=1 pid=278547 prio 1 -> 1
+PULSEGUARD: RECOVERED id=1 name=ctrl-loop pid=278547 misses=18 max_jitter_us=16318
+PG_DEMO: iter=500 hb=500 misses=18 max_jitter_us=16318 last_jitter_us=-23
+PG_DEMO: done iterations=500 heartbeats=500 misses=18 max_jitter_us=16318
+PULSEGUARD: DEREGISTER id=1 name=ctrl-loop pid=278547 hb=500 misses=18 max_jitter_us=16318
+=== PULSEGUARD TEST 1 finished rc=0 ===
+=== PULSEGUARD TEST 2: fault injection at iter 250 (expect 1 miss + demote) ===
+PULSEGUARD: REGISTER id=2 name=ctrl-loop pid=286740 period=10ms deadline=10ms policy=DEMOTE
+PG_DEMO: registered id=2 name=ctrl-loop period=10ms deadline=10ms policy=1 pid=286740
+PG_DEMO: fault injection armed at iteration 250 (30 ms stall)
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=547 hb=0 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 10 -> 5
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=1 max_jitter_us=0
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=53 hb=8 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 5 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=2 max_jitter_us=4084
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=1068 hb=12 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=3 max_jitter_us=4878
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=749 hb=21 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=4 max_jitter_us=4878
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=1 hb=51 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=5 max_jitter_us=4878
+PG_DEMO: iter=100 hb=100 misses=5 max_jitter_us=4878 last_jitter_us=-23
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=12 hb=100 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=6 max_jitter_us=4878
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=6 hb=117 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=7 max_jitter_us=4878
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=186 hb=124 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=8 max_jitter_us=4878
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=547 hb=146 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=9 max_jitter_us=4878
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=542 hb=167 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=10 max_jitter_us=5111
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=160 hb=180 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=11 max_jitter_us=5111
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=72 hb=195 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=12 max_jitter_us=5111
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=539 hb=198 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=13 max_jitter_us=5111
+PG_DEMO: iter=200 hb=200 misses=13 max_jitter_us=5111 last_jitter_us=-4235
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=376 hb=223 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=14 max_jitter_us=5111
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=36 hb=243 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=15 max_jitter_us=5111
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=1 hb=249 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=16 max_jitter_us=5111
+PG_DEMO: *** injecting 30 ms stall at iter 250 ***
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=868 hb=250 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=17 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=663 hb=261 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=18 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=100 hb=289 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=19 max_jitter_us=30057
+PG_DEMO: iter=300 hb=300 misses=19 max_jitter_us=30057 last_jitter_us=-66
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=480 hb=310 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=20 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=21 hb=346 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=21 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=681 hb=366 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=22 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=431 hb=375 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=23 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=363 hb=391 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=24 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=20 hb=397 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=25 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=4274 hb=398 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=26 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=2477 hb=399 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=27 max_jitter_us=30057
+PG_DEMO: iter=400 hb=400 misses=27 maPULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=2239 hb=400 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+x_jitter_us=30057 last_jitter_us=10083
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=28 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=2956 hb=409 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=29 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=486 hb=414 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=30 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=136 hb=416 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=31 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=1910 hb=418 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=32 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=5037 hb=428 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=33 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=1472 hb=433 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=34 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=4305 hb=449 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=35 max_jitter_us=30057
+PULSEGUARD: DEADLINE MISS id=2 name=ctrl-loop pid=286740 overrun_us=85 hb=489 policy=DEMOTE
+PULSEGUARD: DEMOTE id=2 pid=286740 prio 1 -> 1
+PULSEGUARD: RECOVERED id=2 name=ctrl-loop pid=286740 misses=36 max_jitter_us=30057
+PG_DEMO: iter=500 hb=500 misses=36 max_jitter_us=30057 last_jitter_us=57
+PG_DEMO: done iterations=500 heartbeats=500 misses=36 max_jitter_us=30057
+PULSEGUARD: DEREGISTER id=2 name=ctrl-loop pid=286740 hb=500 misses=36 max_jitter_us=30057
+=== PULSEGUARD TEST 2 finished rc=0 ===
+=== PULSEGUARD TEST 3: 50ms loop, LOG_ONLY (baseline above TCG noise floor) ===
+PULSEGUARD: REGISTER id=3 name=ctrl-loop pid=294931 period=50ms deadline=50ms policy=LOG_ONLY
+PG_DEMO: registered id=3 name=ctrl-loop period=50ms deadline=50ms policy=0 pid=294931
+PULSEGUARD: DEADLINE MISS id=3 name=ctrl-loop pid=294931 overrun_us=222 hb=0 policy=LOG_ONLY
+PULSEGUARD: RECOVERED id=3 name=ctrl-loop pid=294931 misses=1 max_jitter_us=0
+PULSEGUARD: DEADLINE MISS id=3 name=ctrl-loop pid=294931 overrun_us=159 hb=10 policy=LOG_ONLY
+PULSEGUARD: RECOVERED id=3 name=ctrl-loop pid=294931 misses=2 max_jitter_us=3336
+PULSEGUARD: DEADLINE MISS id=3 name=ctrl-loop pid=294931 overrun_us=480 hb=26 policy=LOG_ONLY
+PULSEGUARD: RECOVERED id=3 name=ctrl-loop pid=294931 misses=3 max_jitter_us=3425
+PULSEGUARD: DEADLINE MISS id=3 name=ctrl-loop pid=294931 overrun_us=12 hb=51 policy=LOG_ONLY
+PULSEGUARD: RECOVERED id=3 name=ctrl-loop pid=294931 misses=4 max_jitter_us=3425
+PG_DEMO: iter=100 hb=100 misses=4 max_jitter_us=3425 last_jitter_us=1223
+PULSEGUARD: DEADLINE MISS id=3 name=ctrl-loop pid=294931 overrun_us=7442 hb=101 policy=LOG_ONLY
+PULSEGUARD: RECOVERED id=3 name=ctrl-loop pid=294931 misses=5 max_jitter_us=10442
+PG_DEMO: iter=200 hb=200 misses=5 max_jitter_us=10442 last_jitter_us=295
+PULSEGUARD: DEADLINE MISS id=3 name=ctrl-loop pid=294931 overrun_us=2368 hb=218 policy=LOG_ONLY
+PULSEGUARD: RECOVERED id=3 name=ctrl-loop pid=294931 misses=6 max_jitter_us=10442
+PULSEGUARD: DEADLINE MISS id=3 name=ctrl-loop pid=294931 overrun_us=42 hb=252 policy=LOG_ONLY
+PULSEGUARD: RECOVERED id=3 name=ctrl-loop pid=294931 misses=7 max_jitter_us=10442
+PULSEGUARD: DEADLINE MISS id=3 name=ctrl-loop pid=294931 overrun_us=627 hb=263 policy=LOG_ONLY
+PULSEGUARD: RECOVERED id=3 name=ctrl-loop pid=294931 misses=8 max_jitter_us=10442
+PG_DEMO: iter=300 hb=300 misses=8 max_jitter_us=10442 last_jitter_us=79
+PG_DEMO: done iterations=300 heartbeats=300 misses=8 max_jitter_us=10442
+PULSEGUARD: DEREGISTER id=3 name=ctrl-loop pid=294931 hb=300 misses=8 max_jitter_us=10442
+=== PULSEGUARD TEST 3 finished rc=0 ===
+=== PULSEGUARD DAY-1 TEST COMPLETE ===
+
+To exit QEMU, type <ctrl>a x
+
+[?7hProcess count:22
+Startup complete
+QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64

@@ -1,0 +1,90 @@
+
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+# ---> Starting devb
+---> Mounting file systems
+Path=0 - Intel 82371SB
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+No fstab entries found for type /boot
+---> Starting Networking
+if_up: tries exhausted
+ifconfig: interface vtnet0 does not exist
+no valid interfaces found
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+=== PULSEGUARD DAY-2 DEMO ===
+PULSEGUARD: server up, listening on /dev/pulseguard (monitor tick 1 ms, max 32 tasks, server prio 21)
+PULSEGUARD: monitor thread up (1 ms timer+pulse)
+=== PHASE A: CLEAN RUN (pump-loop prio 9 + ctrl-loop prio 10, no faults) ===
+PULSEGUARD: REGISTER id=1 name=ctrl-loop pid=290836 period=50ms deadline=300ms policy=DEMOTE demote_floor=5
+PG_DEMO: registered id=1 name=ctrl-loop period=50ms deadline=300ms policy=1 pid=290836 prio=10 demote_floor=5
+PULSEGUARD: REGISTER id=2 name=pump-loop pid=290835 period=50ms deadline=300ms policy=LOG_ONLY demote_floor=0
+PG_DEMO: registered id=2 name=pump-loop period=50ms deadline=300ms policy=0 pid=290835 prio=9 demote_floor=0
+PG_DEMO: iter=20 hb=20 misses=0 max_jitter_us=40902 win_max_jitter_us=40902 last_jitter_us=17801
+PG_DEMO: iter=20 hb=20 misses=0 max_jitter_us=40907 win_max_jitter_us=40907 last_jitter_us=18366
+PG_DEMO: iter=40 hb=40 misses=0 max_jitter_us=40902 win_max_jitter_us=40091 last_jitter_us=-37573
+PG_DEMO: iter=40 hb=40 misses=0 max_jitter_us=40907 win_max_jitter_us=40343 last_jitter_us=-35831
+PG_DEMO: iter=60 hb=60 misses=0 max_jitter_us=58885 win_max_jitter_us=58885 last_jitter_us=-49747
+PG_DEMO: done iterations=60 heartbeats=60 misses=0 max_jitter_us=58885
+PULSEGUARD: DEREGISTER id=1 name=ctrl-loop pid=290836 hb=60 misses=0 max_jitter_us=58885
+PG_DEMO: iter=60 hb=60 misses=0 max_jitter_us=61845 win_max_jitter_us=61845 last_jitter_us=-49747
+PG_DEMO: done iterations=60 heartbeats=60 misses=0 max_jitter_us=61845
+PULSEGUARD: DEREGISTER id=2 name=pump-loop pid=290835 hb=60 misses=0 max_jitter_us=61845
+=== PHASE A COMPLETE ===
+=== PHASE B: FAULT INJECTION (ctrl-loop busy-stalls 600 ms every 40 iters) ===
+PULSEGUARD: REGISTER id=3 name=ctrl-loop pid=315412 period=50ms deadline=300ms policy=DEMOTE demote_floor=5
+PG_DEMO: registered id=3 name=ctrl-loop period=50ms deadline=300ms policy=1 pid=315412 prio=10 demote_floor=5
+PG_DEMO: recurring fault every 40 iterations (600 ms busy stall)
+PULSEGUARD: REGISTER id=4 name=pump-loop pid=315411 period=50ms deadline=300ms policy=LOG_ONLY demote_floor=0
+PG_DEMO: registered id=4 name=pump-loop period=50ms deadline=300ms policy=0 pid=315411 prio=9 demote_floor=0
+PG_DEMO: iter=20 hb=20 misses=0 max_jitter_us=53362 win_max_jitter_us=53362 last_jitter_us=-45929
+PG_DEMO: iter=20 hb=20 misses=0 max_jitter_us=52585 win_max_jitter_us=52585 last_jitter_us=-44191
+PG_DEMO: iter=40 hb=40 misses=0 max_jitter_us=70691 win_max_jitter_us=70691 last_jitter_us=-49747
+PG_DEMO: iter=40 hb=40 misses=0 max_jitter_us=69965 win_max_jitter_us=69965 last_jitter_us=-49747
+PG_DEMO: *** injecting 600 ms busy stall at iter 40 ***
+PULSEGUARD: DEADLINE MISS id=3 name=ctrl-loop pid=315412 overrun_us=2657 hb=40 policy=DEMOTE
+PULSEGUARD: DEMOTE id=3 pid=315412 prio 10 -> 5
+PULSEGUARD: DEADLINE MISS id=4 name=pump-loop pid=315411 overrun_us=1318 hb=40 policy=LOG_ONLY
+PULSEGUARD: RECOVERED id=4 name=pump-loop pid=315411 misses=1 max_jitter_us=540373
+PULSEGUARD: RECOVERED id=3 name=ctrl-loop pid=315412 misses=1 max_jitter_us=592499
+PG_DEMO: iter=60 hb=60 misses=1 max_jitter_us=540373 win_max_jitter_us=540373 last_jitter_us=-21176
+PG_DEMO: iter=60 hb=60 misses=1 max_jitter_us=592499 win_max_jitter_us=592499 last_jitter_us=-20393
+PG_DEMO: iter=80 hb=80 misses=1 max_jitter_us=540373 win_max_jitter_us=41033 last_jitter_us=32351
+PG_DEMO: iter=80 hb=80 misses=1 max_jitter_us=592499 win_max_jitter_us=41290 last_jitter_us=33419
+PG_DEMO: *** injecting 600 ms busy stall at iter 80 ***
+PULSEGUARD: DEADLINE MISS id=3 name=ctrl-loop pid=315412 overrun_us=434 hb=80 policy=DEMOTE
+PULSEGUARD: DEMOTE SKIPPED id=3 pid=315412 prio 5 already at floor 5
+PULSEGUARD: RECOVERED id=3 name=ctrl-loop pid=315412 misses=2 max_jitter_us=592499
+PG_DEMO: iter=100 hb=100 misses=1 max_jitter_us=540373 win_max_jitter_us=48341 last_jitter_us=-49747
+PG_DEMO: iter=100 hb=100 misses=2 max_jitter_us=592499 win_max_jitter_us=551574 last_jitter_us=13433
+PG_DEMO: iter=120 hb=120 misses=2 max_jitter_us=592499 win_max_jitter_us=42136 last_jitter_us=-158
+PG_DEMO: iter=120 hb=120 misses=1 max_jitter_us=540373 win_max_jitter_us=48072 last_jitter_us=-13
+PG_DEMO: *** injecting 600 ms busy stall at iter 120 ***
+PULSEGUARD: DEADLINE MISS id=3 name=ctrl-loop pid=315412 overrun_us=232 hb=120 policy=DEMOTE
+PULSEGUARD: DEMOTE SKIPPED id=3 pid=315412 prio 5 already at floor 5
+PULSEGUARD: RECOVERED id=3 name=ctrl-loop pid=315412 misses=3 max_jitter_us=600517
+PG_DEMO: iter=140 hb=140 misses=1 max_jitter_us=540373 win_max_jitter_us=40727 last_jitter_us=15275
+PG_DEMO: iter=140 hb=140 misses=3 max_jitter_us=600517 win_max_jitter_us=600517 last_jitter_us=18358
+PG_DEMO: iter=160 hb=160 misses=1 max_jitter_us=540373 win_max_jitter_us=49680 last_jitter_us=-49747
+PG_DEMO: done iterations=160 heartbeats=160 misses=1 max_jitter_us=540373
+PULSEGUARD: DEREGISTER id=4 name=pump-loop pid=315411 hb=160 misses=1 max_jitter_us=540373
+PG_DEMO: iter=160 hb=160 misses=3 max_jitter_us=600517 win_max_jitter_us=49110 last_jitter_us=-49747
+PG_DEMO: done iterations=160 heartbeats=160 misses=3 max_jitter_us=600517
+PULSEGUARD: DEREGISTER id=3 name=ctrl-loop pid=315412 hb=160 misses=3 max_jitter_us=600517
+=== PHASE B COMPLETE ===
+=== PULSEGUARD DAY-2 DEMO COMPLETE ===
+
+To exit QEMU, type <ctrl>a x
+
+[?7hProcess count:22
+Startup complete
+QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
